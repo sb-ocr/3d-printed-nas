@@ -1,2 +1,14 @@
-
 .DS_Store
+._*
+Thumbs.db
+Desktop.ini
+__MACOSX/
+*.gcode
+*.bgcode
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.bak
+*.backup
